@@ -42,6 +42,7 @@ EXPECTED_ALL = [
     "Requests",
     "RequestsWrapper",
     "RememberizerAPIWrapper",
+    "RepullAPIWrapper",
     "SQLDatabase",
     "SceneXplainAPIWrapper",
     "SearchApiAPIWrapper",

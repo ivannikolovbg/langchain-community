@@ -117,6 +117,9 @@ if TYPE_CHECKING:
         PubMedAPIWrapper,
     )
     from langchain_community.utilities.rememberizer import RememberizerAPIWrapper
+    from langchain_community.utilities.repull import (
+        RepullAPIWrapper,
+    )
     from langchain_community.utilities.requests import (
         Requests,
         RequestsWrapper,
@@ -205,6 +208,7 @@ __all__ = [
     "PowerBIDataset",
     "PubMedAPIWrapper",
     "RememberizerAPIWrapper",
+    "RepullAPIWrapper",
     "Requests",
     "RequestsWrapper",
     "RivaASR",
@@ -266,6 +270,7 @@ _module_lookup = {
     "PowerBIDataset": "langchain_community.utilities.powerbi",
     "PubMedAPIWrapper": "langchain_community.utilities.pubmed",
     "RememberizerAPIWrapper": "langchain_community.utilities.rememberizer",
+    "RepullAPIWrapper": "langchain_community.utilities.repull",
     "Requests": "langchain_community.utilities.requests",
     "RequestsWrapper": "langchain_community.utilities.requests",
     "RivaASR": "langchain_community.utilities.nvidia_riva",
